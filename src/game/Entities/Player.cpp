@@ -4300,6 +4300,14 @@ void Player::BuildPlayerRepop()
 
 void Player::ResurrectPlayer(float restore_percent, bool applySickness)
 {
+     if (GetSession() && GetSession()->GetSecurity() == SEC_PLAYER)
+        {
+             GetSession()->SendNotification("You are permanently dead.");
+              return;
+
+
+        }
+
     SetDeathState(ALIVE);
 
     if (getRace() == RACE_NIGHTELF)
@@ -4409,6 +4417,14 @@ std::pair<bool, AreaTrigger const*> Player::CheckAndRevivePlayerOnDungeonEnter(M
 
 void Player::KillPlayer()
 {
+        if (GetSession() && GetSession()->GetSecurity() == SEC_PLAYER)
+        {
+            CharacterDatabase.PExecute(
+                "UPDATE characters SET hardcore_dead = 1 WHERE guid = %u",
+                GetGUIDLow()
+            );
+        }
+
     SendMoveRoot(true);
 
     SetDeathState(CORPSE);
