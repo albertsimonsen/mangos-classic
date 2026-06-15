@@ -95,6 +95,12 @@ void WorldSession::HandleSendMail(WorldPacket& recv_data)
 
     // packet read complete, now do check
 
+    if (GetSecurity() == SEC_PLAYER)
+    {
+        _player->SendMailResult(0, MAIL_SEND, MAIL_ERR_DISABLED_FOR_TRIAL_ACC);
+        return;
+    }
+
     if (!CheckMailBox(mailboxGuid))
         return;
 
