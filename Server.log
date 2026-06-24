@@ -1,0 +1,673 @@
+2026-06-17 18:26:20 [CMaNGOS Classic World server v0.18] id(1) port(8085)
+2026-06-17 18:26:20 
+
+       _____     __  __       _   _  _____  ____   _____ 
+      / ____|   |  \/  |     | \ | |/ ____|/ __ \ / ____|
+     | |        | \  / |     |  \| | |  __  |  | | (___  
+     | |ontinued| |\/| | __ _| . ` | | |_ | |  | |\___ \ 
+     | |____    | |  | |/ _` | |\  | |__| | |__| |____) |
+      \_____|   |_|  |_| (_| |_| \_|\_____|\____/ \____/ 
+      http://cmangos.net\__,_|     Doing emulation right!
+
+
+2026-06-17 18:26:20 Built on Jun  7 2026 at 22:51:15
+2026-06-17 18:26:20 Built for Linux_x64 (little-endian)
+2026-06-17 18:26:20 Using commit hash(4d42ae0bfac5b70b6c3f73a6827f57fdf27d32b2) committed on 2026-05-23T22:18:02+02:00
+2026-06-17 18:26:20 Using configuration file /usr/local/etc/mangosd.conf.
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 <Ctrl-C> to stop.
+2026-06-17 18:26:20 World Database total connections: 2
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 Character Database total connections: 2
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 Login Database total connections: 2
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 Logs Database total connections: 2
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 MySQL client library: 3.4.9
+2026-06-17 18:26:20 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 Realm running as realm ID 1
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 Using World DB: Classic DB version 1.12.1 "Melting Pot v2". For Classic core z2815.
+2026-06-17 18:26:20 Using creature EventAI: ACID 1.12.x (Classic) for CMaNGOS-CLASSIC (1.12.X Client)
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 Using DataDir /usr/local/share/mangos/
+2026-06-17 18:26:20 WORLD: VMap support included. LineOfSight:1, getHeight:1, indoorCheck:1
+2026-06-17 18:26:20 WORLD: VMap data directory is: /usr/local/share/mangos/vmaps
+2026-06-17 18:26:20 WORLD: MMap pathfinding enabled
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 Loading MaNGOS strings...
+2026-06-17 18:26:20 Loading texts from mangos_string
+2026-06-17 18:26:20 >> Loaded 915 MaNGOS strings from table mangos_string
+2026-06-17 18:26:20 
+2026-06-17 18:26:20 Loading spell_template...
+2026-06-17 18:26:21 >> Loaded 22374 spell_template records
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 >> Loaded 709 spell_cone records
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Loading spell groups...
+2026-06-17 18:26:21 >> Loaded 0 spell groups
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 ERROR:Spell (ID:27094) listed in `spell_group_spell` group id 1 does not exist.
+2026-06-17 18:26:21 ERROR:Spell (ID:27089) listed in `spell_group_spell` group id 2 does not exist.
+2026-06-17 18:26:21 ERROR:Spell (ID:28170) listed in `spell_group_spell` group id 3 does not exist.
+2026-06-17 18:26:21 ERROR:Spell (ID:27143) listed in `spell_group_spell` group id 7 does not exist.
+2026-06-17 18:26:21 ERROR:Spell (ID:30910) listed in `spell_group_spell` group id 12 does not exist.
+2026-06-17 18:26:21 >> Loaded 0 spell group spells
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Loading broadcast_text...
+2026-06-17 18:26:21 >> Loaded 11104 texts from broadcast_text
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Loading world safe locs ...
+2026-06-17 18:26:21 >> Loaded 122 world safe locs
+2026-06-17 18:26:21 Initialize DBC data stores...
+2026-06-17 18:26:21 >> Initialized 52 data stores
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Using enUS DBC Locale as default. All available DBC locales: enUS 
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Loading cinematic...
+2026-06-17 18:26:21 >> Loaded 0 cinematic waypoint sets in 0 ms
+2026-06-17 18:26:21 
+2026-06-17 18:26:21 Loading Script Names...
+2026-06-17 18:26:22 >> Loaded 402 Script Names
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading WorldTemplate...
+2026-06-17 18:26:22 >> Loaded 2 World Template definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading InstanceTemplate...
+2026-06-17 18:26:22 >> Loaded 33 Instance Template definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading SkillLineAbilityMultiMaps Data...
+2026-06-17 18:26:22 >> Loaded 5072 SkillLineAbility MultiMaps Data
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading SkillRaceClassInfoMultiMap Data...
+2026-06-17 18:26:22 >> Loaded 148 SkillRaceClassInfo MultiMap Data
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Packing instances...
+2026-06-17 18:26:22 >> Instance numbers remapped, next instance id is 2
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Cleaning up instances...
+2026-06-17 18:26:22 >> Instances cleaned up
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Packing groups...
+2026-06-17 18:26:22 >> Group Ids remapped, next group id is 1
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Page Texts...
+2026-06-17 18:26:22 >> Loaded 1435 page texts
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading String Ids...
+2026-06-17 18:26:22 Loading Game Object Templates...
+2026-06-17 18:26:22 >> Loaded 10744 game object templates
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading GameObject models...
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Spell Chain Data...
+2026-06-17 18:26:22 >> Loaded 2892 spell chain records (1786 from DBC data with 2 req field updates, and 1106 loaded from table)
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Checking Spell Cone Data...
+2026-06-17 18:26:22 Loading Spell Elixir types...
+2026-06-17 18:26:22 >> Loaded 60 spell elixir definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Spell Facing Flags...
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 >> Loaded 973 facing caster flags
+2026-06-17 18:26:22 Loading Spell Learn Skills...
+2026-06-17 18:26:22 >> Loaded 58 Spell Learn Skills from DBC
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Spell Learn Spells...
+2026-06-17 18:26:22 >> Loaded 9 spell learn spells + 4735 found in DBC
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Spell Proc Event conditions...
+2026-06-17 18:26:22 ERROR:Spell 905 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 945 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 325 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 8134 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 10432 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 10431 listed in `spell_proc_event` is not first rank (324) in chain
+2026-06-17 18:26:22 ERROR:Spell 12574 listed in `spell_proc_event` is not first rank (11213) in chain
+2026-06-17 18:26:22 ERROR:Spell 12577 listed in `spell_proc_event` is not first rank (11213) in chain
+2026-06-17 18:26:22 ERROR:Spell 12575 listed in `spell_proc_event` is not first rank (11213) in chain
+2026-06-17 18:26:22 ERROR:Spell 12812 listed in `spell_proc_event` is not first rank (12281) in chain
+2026-06-17 18:26:22 ERROR:Spell 12576 listed in `spell_proc_event` is not first rank (11213) in chain
+2026-06-17 18:26:22 ERROR:Spell 12815 listed in `spell_proc_event` is not first rank (12281) in chain
+2026-06-17 18:26:22 ERROR:Spell 12813 listed in `spell_proc_event` is not first rank (12281) in chain
+2026-06-17 18:26:22 ERROR:Spell 12814 listed in `spell_proc_event` is not first rank (12281) in chain
+2026-06-17 18:26:22 ERROR:Spell 13961 listed in `spell_proc_event` is not first rank (13960) in chain
+2026-06-17 18:26:22 ERROR:Spell 13964 listed in `spell_proc_event` is not first rank (13960) in chain
+2026-06-17 18:26:22 ERROR:Spell 13962 listed in `spell_proc_event` is not first rank (13960) in chain
+2026-06-17 18:26:22 ERROR:Spell 13963 listed in `spell_proc_event` is not first rank (13960) in chain
+2026-06-17 18:26:22 ERROR:Spell 14071 listed in `spell_proc_event` is not first rank (13983) in chain
+2026-06-17 18:26:22 ERROR:Spell 16280 listed in `spell_proc_event` is not first rank (16257) in chain
+2026-06-17 18:26:22 ERROR:Spell 16277 listed in `spell_proc_event` is not first rank (16257) in chain
+2026-06-17 18:26:22 ERROR:Spell 16278 listed in `spell_proc_event` is not first rank (16257) in chain
+2026-06-17 18:26:22 ERROR:Spell 14070 listed in `spell_proc_event` is not first rank (13983) in chain
+2026-06-17 18:26:22 ERROR:Spell 16279 listed in `spell_proc_event` is not first rank (16257) in chain
+2026-06-17 18:26:22 ERROR:Spell 19308 listed in `spell_proc_event` is not first rank (18137) in chain
+2026-06-17 18:26:22 ERROR:Spell 19312 listed in `spell_proc_event` is not first rank (18137) in chain
+2026-06-17 18:26:22 ERROR:Spell 19309 listed in `spell_proc_event` is not first rank (18137) in chain
+2026-06-17 18:26:22 ERROR:Spell 19311 listed in `spell_proc_event` is not first rank (18137) in chain
+2026-06-17 18:26:22 ERROR:Spell 19310 listed in `spell_proc_event` is not first rank (18137) in chain
+2026-06-17 18:26:22 ERROR:Spell 20920 listed in `spell_proc_event` is not first rank (20375) in chain
+2026-06-17 18:26:22 ERROR:Spell 20918 listed in `spell_proc_event` is not first rank (20375) in chain
+2026-06-17 18:26:22 ERROR:Spell 20915 listed in `spell_proc_event` is not first rank (20375) in chain
+2026-06-17 18:26:22 ERROR:Spell 20919 listed in `spell_proc_event` is not first rank (20375) in chain
+2026-06-17 18:26:22 ERROR:Spell 29446 listed in `spell_proc_event` is not first rank (29441) in chain
+2026-06-17 18:26:22 ERROR:Spell 29075 listed in `spell_proc_event` is not first rank (29074) in chain
+2026-06-17 18:26:22 ERROR:Spell 29076 listed in `spell_proc_event` is not first rank (29074) in chain
+2026-06-17 18:26:22 ERROR:Spell 29444 listed in `spell_proc_event` is not first rank (29441) in chain
+2026-06-17 18:26:22 ERROR:Spell 29445 listed in `spell_proc_event` is not first rank (29441) in chain
+2026-06-17 18:26:22 ERROR:Spell 29447 listed in `spell_proc_event` is not first rank (29441) in chain
+2026-06-17 18:26:22 >> Loaded 193 extra spell proc event conditions +10 custom proc (inc. +8 custom ranks)
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Spell Proc Item Enchant...
+2026-06-17 18:26:22 >> Loaded 7 proc item enchant definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Aggro Spells Definitions...
+2026-06-17 18:26:22 >> Loaded 111 spell threat entries
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading NPC Texts...
+2026-06-17 18:26:22 >> Loaded 2446 npc texts
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Item Random Enchantments Table...
+2026-06-17 18:26:22 >> Loaded 27892 Item Enchantment definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Item Templates...
+2026-06-17 18:26:22 >> Loaded 17718 item prototypes
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Item Texts...
+2026-06-17 18:26:22 >> Loaded 2 item texts
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Model Based Info Data...
+2026-06-17 18:26:22 >> Loaded 10534 creature model based info
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Equipment templates...
+2026-06-17 18:26:22 >> Loaded 5318 equipment template
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Stats...
+2026-06-17 18:26:22 >> Found 210 creature stats definitions.
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature templates...
+2026-06-17 18:26:22 >> Loaded 10389 creature definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature immunities...
+2026-06-17 18:26:22 >> Loaded 507 creature_immunities definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Combat Conditions, Unit Conditions and Worldstate Expressions...
+2026-06-17 18:26:22 >> Loaded 0 unit_condition definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 >> Loaded 0 UnitCondition definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 >> Loaded 0 combat_condition definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature spell lists...
+2026-06-17 18:26:22 ERROR:LoadCreatureSpellLists: Invalid creature_spell_list 1606302 spell 57376 does not exist. Skipping.
+2026-06-17 18:26:22 ERROR:LoadCreatureSpellLists: Invalid creature_spell_list 1606302 spell 57377 does not exist. Skipping.
+2026-06-17 18:26:22 >> Loaded 0 creature_spell_list definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature cooldowns...
+2026-06-17 18:26:22 >> Loaded 0 creature_cooldowns definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature template spells...
+2026-06-17 18:26:22 >> Loaded 0 creature_cooldowns definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading ItemRequiredTarget...
+2026-06-17 18:26:22 >> Loaded 49 Item required targets
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Reputation Reward Rates...
+2026-06-17 18:26:22 >> Loaded 3 reputation_reward_rate
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Reputation OnKill Data...
+2026-06-17 18:26:22 >> Loaded 470 creature award reputation definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Reputation Spillover Data...
+2026-06-17 18:26:22 >> Loaded 12 reputation_spillover_template
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Points Of Interest Data...
+2026-06-17 18:26:22 >> Loaded 244 Points of Interest definitions
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Pet Create Spells...
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 >> Loaded 7 pet create spells from table and 333 from DBC
+2026-06-17 18:26:22 Loading Creature Conditional Spawn Data...
+2026-06-17 18:26:22 ERROR:creature_conditional_spawn table is empty!
+
+2026-06-17 18:26:22 >> Loaded 0 creature_conditional_spawn entries
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Spawn Template Data...
+2026-06-17 18:26:22 >> Loaded 78 creature_spawn_data_template entries
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Spawn Entry Data...
+2026-06-17 18:26:22 >> Loaded 8073 creature_spawn_entry entries
+2026-06-17 18:26:22 
+2026-06-17 18:26:22 Loading Creature Data...
+2026-06-17 18:26:25 >> Loaded 66436 creatures
+2026-06-17 18:26:25 
+2026-06-17 18:26:25 Loading Gameobject Spawn Entry Data...
+2026-06-17 18:26:25 >> Loaded 5103 gameobject_spawn_entry entries
+2026-06-17 18:26:25 
+2026-06-17 18:26:25 Loading Gameobject Data...
+2026-06-17 18:26:25 >> Loaded 47715 gameobjects
+2026-06-17 18:26:25 
+2026-06-17 18:26:25 Loading SpellsScriptTarget...
+2026-06-17 18:26:25 >> Loaded 913 spell_script_target definitions
+2026-06-17 18:26:25 
+2026-06-17 18:26:25 Generating SpellTargetMgr data...
+
+2026-06-17 18:26:25 Loading Creature Addon Data...
+2026-06-17 18:26:26 >> Loaded 7474 creature template addons
+2026-06-17 18:26:26 >> Loaded 1789 creature addons
+2026-06-17 18:26:26 >>> Creature Addon Data loaded
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading CreatureLinking Data...
+2026-06-17 18:26:26 > Loading table `creature_linking_template`
+2026-06-17 18:26:26 >> Loaded creature linking for 155 creature-entries
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 > Loading table `creature_linking`
+2026-06-17 18:26:26 >> Loaded creature linking for 1183 creature-Guids
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Objects Pooling Data...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 4208 objects pools
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 156 creatures in pools from `pool_creature`
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 722 creatures in pools from `pool_creature_template`
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 20418 gameobject in pools from `pool_gameobject`
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 824 gameobject in pools from `pool_gameobject_template`
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 2985 pools in mother pools
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Weather Data...
+2026-06-17 18:26:26 >> Loaded 33 weather definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Quests...
+2026-06-17 18:26:26 >> Loaded 4245 quests definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Quests Relations...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 257 quest relations from gameobject_questrelation
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 208 quest relations from gameobject_involvedrelation
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 3827 quest relations from creature_questrelation
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 3951 quest relations from creature_involvedrelation
+2026-06-17 18:26:26 >>> Quests Relations loaded
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Game Event Data...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 68 game events
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 3239 creatures in game events
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 11204 gameobjects in game events
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 1072 creature reactions at game events
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 61 quest additions in game events
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 1 start/end game event mails
+2026-06-17 18:26:26 >>> Game Event Data loaded
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Dungeon Encounters...
+2026-06-17 18:26:26 Loading WorldState Names...
+2026-06-17 18:26:26 >> Loaded 533 worldstate names
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Conditions...
+2026-06-17 18:26:26 >> Loaded 1260 Condition definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Spawn Groups
+2026-06-17 18:26:26 >> Loaded 1334 spawn_group definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Transports...
+2026-06-17 18:26:26 >> Loaded 9 transports
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Creating map persistent states for non-instanceable maps...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Creature Respawn Data...
+2026-06-17 18:26:26 >> Loaded 0 creature respawn time.
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Gameobject Respawn Data...
+2026-06-17 18:26:26 >> Loaded 0 gameobject respawn time.
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading SpellArea Data...
+2026-06-17 18:26:26 >> Loaded 5 spell area requirements
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading AreaTrigger definitions...
+2026-06-17 18:26:26 >> Loaded 103 area trigger teleport definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Quest Area Triggers...
+2026-06-17 18:26:26 >> Loaded 45 quest trigger points
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Tavern Area Triggers...
+2026-06-17 18:26:26 >> Loaded 42 tavern triggers
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading AreaTrigger script names...
+2026-06-17 18:26:26 >> Loaded 58 areatrigger scripts
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading event id script names...
+2026-06-17 18:26:26 >> Loaded 50 scripted event id
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Graveyard-zone links...
+2026-06-17 18:26:26 >> Loaded 190 graveyard-zone links
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading taxi flight shortcuts...
+2026-06-17 18:26:26 >> Loaded 98 taxi shortcuts
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading spell target destination coordinates...
+2026-06-17 18:26:26 >> Loaded 353 spell target destination coordinates
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading SpellAffect definitions...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 135 spell affect definitions
+2026-06-17 18:26:26 Loading spell pet auras...
+2026-06-17 18:26:26 >> Loaded 24 spell pet auras
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Player Create Info & Level Stats...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 40 player create definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 0 custom player create items
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 954 player create skills
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 1497 player create spells
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 215 player create actions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 540 level health/mana definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 2400 level stats definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 >> Loaded 60 xp for level definitions
+2026-06-17 18:26:26 >>> Player Create Info & Level Stats loaded
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Exploration BaseXP Data...
+2026-06-17 18:26:26 >> Loaded 61 BaseXP definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Pet Name Parts...
+2026-06-17 18:26:26 >> Loaded 260 pet name parts
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Cleaning character database...
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading the max pet number...
+2026-06-17 18:26:26 >> Loaded the max pet number: 0
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading pet level stats...
+2026-06-17 18:26:26 >> Loaded 1560 level pet stats definitions
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Player Corpses...
+2026-06-17 18:26:26 >> Loaded 0 corpses
+2026-06-17 18:26:26 
+2026-06-17 18:26:26 Loading Loot Tables...
+2026-06-17 18:26:27 >> Loaded 151797 loot definitions (4238 templates) from table creature_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 155 loot definitions (135 templates) from table fishing_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 12547 loot definitions (577 templates) from table gameobject_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 3966 loot definitions (180 templates) from table item_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 75 loot definitions (75 templates) from table mail_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 6994 loot definitions (1569 templates) from table pickpocketing_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 2802 loot definitions (771 templates) from table skinning_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 80 loot definitions (37 templates) from table disenchant_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 32972 loot definitions (551 templates) from table reference_loot_template
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >>> Loot Tables loaded
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Skill Fishing base level requirements...
+2026-06-17 18:26:27 >> Loaded 57 areas for fishing base skill level
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Instance encounters data...
+2026-06-17 18:26:27 >> Loaded 240 Instance Encounters
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Npc Text Id...
+2026-06-17 18:26:27 >> Loaded 65 NpcTextId
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Scripts random templates...
+2026-06-17 18:26:27 Loading DB-Scripts Engine...
+2026-06-17 18:26:27 >> Loaded 907 script definitions from table dbscripts_on_relay
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 424 script definitions from table dbscripts_on_gossip
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 734 script definitions from table dbscripts_on_quest_start
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 1943 script definitions from table dbscripts_on_quest_end
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 31 script definitions from table dbscripts_on_spell
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 37 script definitions from table dbscripts_on_go_use
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 180 script definitions from table dbscripts_on_go_template_use
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 445 script definitions from table dbscripts_on_event
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 54 script definitions from table dbscripts_on_creature_death
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 2411 script definitions from table dbscripts_on_creature_movement
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 0 locales_areatrigger_teleport
+2026-06-17 18:26:27 >>> Scripts loaded
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Scripts text locales...
+2026-06-17 18:26:27 Loading Gossip Menus...
+2026-06-17 18:26:27 (Re)Loading Gossip menus...
+2026-06-17 18:26:27 >> Loaded 3920 gossip_menu entries
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 (Re)Loading Gossip menu options...
+2026-06-17 18:26:27 >> Loaded 2504 gossip_menu_option entries
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Vendors...
+2026-06-17 18:26:27 >> Loaded 242 vendor template items
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 11713 vendor items
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Trainers...
+2026-06-17 18:26:27 >> Loaded 1239 trainer template spells
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 >> Loaded 27309 trainer spells
+2026-06-17 18:26:27 
+2026-06-17 18:26:27 Loading Waypoint scripts...
+2026-06-17 18:26:27 Loading Waypoints...
+2026-06-17 18:26:27 ERROR:Table creature_template for this entry(0) guid(23120) was not found!
+2026-06-17 18:26:27 >> Loaded 2956 paths, 53469 nodes and 0 behaviors from waypoints
+2026-06-17 18:26:27 
+2026-06-17 18:26:28 >> Loaded 545 path templates with 17123 nodes and 0 behaviors from waypoint templates
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 >> Loaded 244 path templates with 7752 nodes and 0 behaviors from waypoint movement templates
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading ReservedNames...
+2026-06-17 18:26:28 >> Loaded 0 reserved player names
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading GameObjects for quests...
+2026-06-17 18:26:28 >> Loaded 699 GameObjects for quests
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading BattleMasters...
+2026-06-17 18:26:28 >> Loaded 24 battlemaster entries
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading BattleGround event indexes...
+2026-06-17 18:26:28 >> Loaded 1458 battleground eventindexes
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading GameTeleports...
+2026-06-17 18:26:28 >> Loaded 269 GameTeleports
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Questgiver Greetings...
+2026-06-17 18:26:28 >> Loaded 214 questgiver greetings.
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Trainer Greetings...
+2026-06-17 18:26:28 >> Loaded 491 trainer greetings.
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Localization strings...
+2026-06-17 18:26:28 >> Loaded 0 creature locale strings. DB table `locales_creature` is empty.
+2026-06-17 18:26:28 >> Loaded 0 gameobject locale strings. DB table `locales_gameobject` is empty.
+2026-06-17 18:26:28 >> Loaded 0 Item locale strings. DB table `locales_item` is empty.
+2026-06-17 18:26:28 >> Loaded 0 Quest locale strings. DB table `locales_quest` is empty.
+2026-06-17 18:26:28 >> Loaded 0 NpcText locale strings. DB table `locales_npc_text` is empty.
+2026-06-17 18:26:28 >> Loaded 0 PageText locale strings. DB table `locales_page_text` is empty.
+2026-06-17 18:26:28 >> Loaded 0 gossip_menu_option locale strings. DB table `locales_gossip_menu_option` is empty.
+2026-06-17 18:26:28 >> Loaded 0 points_of_interest locale strings. DB table `locales_points_of_interest` is empty.
+2026-06-17 18:26:28 >> Loaded 0 locales questgiver greetings
+2026-06-17 18:26:28 >> Loaded 0 locales trainer greetings.
+2026-06-17 18:26:28 >> Loaded 66624 texts from broadcast_text_locale
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 >>> Localization strings loaded
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Auctions...
+2026-06-17 18:26:28 >> Loaded 0 auction items
+2026-06-17 18:26:28 >> Loaded 0 auctions. DB table `auction` is empty.
+2026-06-17 18:26:28 >>> Auctions loaded
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Guilds...
+2026-06-17 18:26:28 >> Loaded 0 guild definitions
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading Groups...
+2026-06-17 18:26:28 >> Loaded 0 group definitions
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Returning old mails...
+2026-06-17 18:26:28 >> Only expired mails (need to be return or delete) or DB table `mail` is empty.
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading GM tickets...
+2026-06-17 18:26:28 >> Loaded 0 GM tickets
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading CreatureEventAI Summons...
+2026-06-17 18:26:28 >> Loaded 38 CreatureEventAI summon definitions
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading CreatureEventAI Scripts...
+2026-06-17 18:26:28 >> Loaded 11469 CreatureEventAI scripts
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Initializing Scripting Library...
+2026-06-17 18:26:28   _____           _       _   _____ 
+2026-06-17 18:26:28  / ____|         (_)     | | |  __ \
+2026-06-17 18:26:28 | (___   ___ _ __ _ _ __ | |_| |  | | _____   __
+2026-06-17 18:26:28  \___ \ / __| '__| | '_ \| __| |  | |/ _ \ \ / /
+2026-06-17 18:26:28  ____) | (__| |  | | |_) | |_| |__| |  __/\ V / 
+2026-06-17 18:26:28 |_____/ \___|_|  |_| .__/ \__|_____/ \___| \_/ 
+2026-06-17 18:26:28                    | |
+2026-06-17 18:26:28                    |_| http://www.cmangos.net
+2026-06-17 18:26:28 SD2: Loading Script Texts...
+2026-06-17 18:26:28 Loading texts from script_texts, with additional data
+2026-06-17 18:26:28 ERROR:Entry -1000196 in table `script_texts` has BroadcastTextID 19263 but broadcast_text does not exist.
+2026-06-17 18:26:28 ERROR:Entry -1000197 in table `script_texts` has BroadcastTextID 19244 but broadcast_text does not exist.
+2026-06-17 18:26:28 ERROR:Entry -1000340 in table `script_texts` has BroadcastTextID 22068 but broadcast_text does not exist.
+2026-06-17 18:26:28 ERROR:Entry -1000341 in table `script_texts` has BroadcastTextID 22069 but broadcast_text does not exist.
+2026-06-17 18:26:28 ERROR:Entry -1000342 in table `script_texts` has BroadcastTextID 22070 but broadcast_text does not exist.
+2026-06-17 18:26:28 ERROR:Entry -1000771 in table `script_texts` has BroadcastTextID 21649 but broadcast_text does not exist.
+2026-06-17 18:26:28 >> Loaded 1446 text templates from script_texts
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 SD2: Loading Custom Texts...
+2026-06-17 18:26:28 Loading texts from custom_texts, with additional data
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 >> Loaded 0 string templates. DB table `custom_texts` is empty.
+2026-06-17 18:26:28 SD2: Loading Gossip Texts...
+2026-06-17 18:26:28 Loading texts from gossip_texts
+2026-06-17 18:26:28 >> Loaded 29 string templates from gossip_texts
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 SD2: Loading Script Waypoints for 52 creature(s)...
+2026-06-17 18:26:28 
+>> Loaded 1303 Script Waypoint nodes.
+2026-06-17 18:26:28 SD2: Loading C++ scripts
+
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Loading spell scripts...
+2026-06-17 18:26:28 >> Loaded 402 C++ Scripts.
+2026-06-17 18:26:28 Initialize game time and timers
+2026-06-17 18:26:28 Starting Outdoor PvP System
+2026-06-17 18:26:28 >> Loaded 2 Outdoor PvP zones
+2026-06-17 18:26:28 
+2026-06-17 18:26:28 Starting Map System
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Starting BattleGround System
+2026-06-17 18:26:30 >> Loaded 3 battlegrounds
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Deleting expired bans...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Calculate next weekly quest reset time...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Starting server Maintenance system...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 >> Flushed all ranking points
+2026-06-17 18:26:30 Loading Honor Standing list...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 >> Loaded 0 Horde and 0 Ally honor standing definitions
+2026-06-17 18:26:30 Loading Spam records...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Starting Game Event system...
+2026-06-17 18:26:30 GameEvent 31 "Edge of Madness, Renataki" started.
+2026-06-17 18:26:30 GameEvent 36 "Summer Season Fishing" started.
+2026-06-17 18:26:30 GameEvent 38 "Elemental Invasion: Water" started.
+2026-06-17 18:26:30 GameEvent 400 "DayTime 7AM to 8PM" started.
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Player::DeleteOldChars: Deleting all characters which have been deleted 30 days before...
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 Loading anticheat library
+2026-06-17 18:26:30 ERROR:[Anticheat] Could not find configuration file ../etc/anticheat.conf.
+2026-06-17 18:26:30 Loading antispam system...
+2026-06-17 18:26:30 >> 211 blacklist entries loaded and normalized
+2026-06-17 18:26:30 >> 13 ASCII string replacements loaded
+2026-06-17 18:26:30 >> 42 unicode character replacements loaded
+2026-06-17 18:26:30 Loading Warden scan database...
+2026-06-17 18:26:30 Loading scripted Warden scans...
+2026-06-17 18:26:30 Loading WorldState
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 ---------------------------------------
+2026-06-17 18:26:30       CMANGOS: World initialized       
+2026-06-17 18:26:30 ---------------------------------------
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 SERVER STARTUP TIME: 0 minutes 9 seconds
+2026-06-17 18:26:30 
+2026-06-17 18:26:30 
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3505 Counter: 5341373) DBGuid: 87092 is not moving but have spline movement enabled!
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3507 Counter: 5341372) DBGuid: 87091 is not moving but have spline movement enabled!
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3510 Counter: 5341371) DBGuid: 87090 is not moving but have spline movement enabled!
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3511 Counter: 5341370) DBGuid: 87089 is not moving but have spline movement enabled!
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3508 Counter: 5341369) DBGuid: 87088 is not moving but have spline movement enabled!
+2026-06-17 18:27:16 ERROR:Creature (Entry: 3512 Counter: 5341368) DBGuid: 87082 is not moving but have spline movement enabled!
+2026-06-17 18:40:16 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:19 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:22 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:26 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:29 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:32 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:35 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:38 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:41 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:40:44 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:41:00 <Scripting Library ERROR>: DoBroadcastText with source entry 10184 (TypeId=3, guid=5331302) attempts to process text entry -1249001, but text entry must be positive.
+2026-06-17 18:47:04 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:07 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:10 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:13 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:19 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:22 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:25 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:47:28 <Scripting Library ERROR>: Script requested creature with entry 12758, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 18:50:35 ERROR:Creature (GUIDLow: 5331306 Entry: 15989) has spell 19818 in `auras` field, but aura is already applied.
+2026-06-17 18:57:08 GameEvent 900 "Mother Fang Ascension" started.
+2026-06-17 19:00:01 GameEvent 1024 "Hourly Bells" started.
+2026-06-17 19:01:01 GameEvent 16 "Gurubashi Arena Booty Run" started.
+2026-06-17 19:01:01 GameEvent 1024 "Hourly Bells" removed.
+2026-06-17 19:04:01 GameEvent 16 "Gurubashi Arena Booty Run" removed.
+2026-06-17 19:07:51 ERROR:Creature (Entry: 604 Counter: 5966) DBGuid: 5966 is not moving but have spline movement enabled!
+2026-06-17 19:10:02 ERROR:Creature (GUIDLow: 5331315 Entry: 15275) has spell 18943 in `auras` field, but aura is already applied.
+2026-06-17 19:10:52 <Scripting Library ERROR>: Script requested creature with entry 15276, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 19:10:59 <Scripting Library ERROR>: Script requested creature with entry 15275, but no npc of this entry was created yet, or it was not stored by script for map 0.
+2026-06-17 19:12:13 Halting process...

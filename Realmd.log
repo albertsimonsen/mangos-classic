@@ -1,0 +1,24 @@
+2026-06-17 18:26:12 [CMaNGOS Auth server v0.18] port(3724)
+2026-06-17 18:26:12 
+
+       _____     __  __       _   _  _____  ____   _____ 
+      / ____|   |  \/  |     | \ | |/ ____|/ __ \ / ____|
+     | |        | \  / |     |  \| | |  __  |  | | (___  
+     | |ontinued| |\/| | __ _| . ` | | |_ | |  | |\___ \ 
+     | |____    | |  | |/ _` | |\  | |__| | |__| |____) |
+      \_____|   |_|  |_| (_| |_| \_|\_____|\____/ \____/ 
+      http://cmangos.net\__,_|     Doing emulation right!
+
+
+2026-06-17 18:26:12 Built on Jun  7 2026 at 22:42:31
+2026-06-17 18:26:12 Built for Linux_x64 (little-endian)
+2026-06-17 18:26:12 Using commit hash(4d42ae0bfac5b70b6c3f73a6827f57fdf27d32b2) committed on 2026-05-23T22:18:02+02:00
+2026-06-17 18:26:12 Using configuration file /usr/local/etc/realmd.conf.
+2026-06-17 18:26:12 
+2026-06-17 18:26:12 <Ctrl-C> to stop.
+2026-06-17 18:26:12 Login Database total connections: 2
+2026-06-17 18:26:12 MySQL client library: 3.4.9
+2026-06-17 18:26:12 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:12 MySQL client library: 3.4.9
+2026-06-17 18:26:12 MySQL server ver: 11.8.6-MariaDB-5 from Ubuntu 
+2026-06-17 18:26:12 Added realm id 1, name 'MaNGOS'
